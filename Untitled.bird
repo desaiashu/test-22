@@ -1,0 +1,32 @@
+sig
+  bpm 130
+  system 12tet western
+  scale C chromatic
+
+arr
+  main 32 |fef
+
+tracks
+  1 audio |lgi
+    type audio
+    strip tivraStrip
+  2 midi |qbi
+    type midi
+    plugin tivra4OSC
+    strip tivraStrip
+
+returns
+  0 Hall |ryl
+    fx tivraHall
+    strip tivraStrip
+  1 Plate |rbk
+    fx tivraPlate
+    strip tivraStrip
+  2 Delay |rlt
+    fx tivraDelay
+    strip tivraStrip
+  3 Color |rqw
+    fx tivraDistortion
+    strip tivraStrip
+
+sec main

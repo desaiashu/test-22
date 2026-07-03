@@ -1,0 +1,119 @@
+{
+  "tracks": {
+    "lgi": {
+      "gain": 1.0,
+      "pan": 0.0,
+      "muted": false,
+      "solo": false,
+      "spatial": {
+        "azimuth": 0.0,
+        "elevation": 0.0,
+        "distance": 1.0
+      },
+      "channelFormat": "stereo"
+    },
+    "qbi": {
+      "gain": 1.0,
+      "pan": 0.0,
+      "muted": false,
+      "solo": false,
+      "spatial": {
+        "azimuth": 0.0,
+        "elevation": 0.0,
+        "distance": 1.0
+      },
+      "channelFormat": "stereo"
+    }
+  },
+  "clipMix": {},
+  "sends": [
+    {
+      "trackId": "qbi",
+      "returnId": "rlt",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "qbi",
+      "returnId": "ryl",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "qbi",
+      "returnId": "rbk",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "lgi",
+      "returnId": "ryl",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "lgi",
+      "returnId": "rbk",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "lgi",
+      "returnId": "rlt",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "qbi",
+      "returnId": "rqw",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "lgi",
+      "returnId": "rqw",
+      "gain": 0.0,
+      "preFader": false
+    }
+  ],
+  "returns": {
+    "ryl": {
+      "id": "ryl",
+      "name": "Hall",
+      "busIndex": 0,
+      "gain": 1.0,
+      "pan": 0.0,
+      "muted": false
+    },
+    "rbk": {
+      "id": "rbk",
+      "name": "Plate",
+      "busIndex": 1,
+      "gain": 1.0,
+      "pan": 0.0,
+      "muted": false
+    },
+    "rlt": {
+      "id": "rlt",
+      "name": "Delay",
+      "busIndex": 2,
+      "gain": 1.0,
+      "pan": 0.0,
+      "muted": false
+    },
+    "rqw": {
+      "id": "rqw",
+      "name": "Color",
+      "busIndex": 3,
+      "gain": 1.0,
+      "pan": 0.0,
+      "muted": false
+    }
+  },
+  "master": {
+    "id": "mzn",
+    "gain": 1.0,
+    "muted": false,
+    "mono": false
+  }
+}

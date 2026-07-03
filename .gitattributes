@@ -1,0 +1,21 @@
+# Tivra collab: route large audio binaries through git-LFS.
+samples/** filter=lfs diff=lfs merge=lfs -text
+*.wav  filter=lfs diff=lfs merge=lfs -text
+*.flac filter=lfs diff=lfs merge=lfs -text
+*.aiff filter=lfs diff=lfs merge=lfs -text
+*.aif  filter=lfs diff=lfs merge=lfs -text
+
+# Mode 4 collab: route per-format state files through the
+# songbird-merge driver so rebases auto-resolve field-level
+# conflicts instead of producing conflict markers. The driver
+# binary is wired up by the Tauri app on first project open.
+*.bird          merge=songbird-merge
+*.mixer.json    merge=songbird-merge
+*.plugins.json  merge=songbird-merge
+*.clips.json    merge=songbird-merge
+*.sections.json merge=songbird-merge
+*.motifs.json   merge=songbird-merge
+*.ml.json       merge=songbird-merge
+*.visual.json   merge=songbird-merge
+*.dubs.json     merge=songbird-merge
+*.state.json    merge=songbird-merge
