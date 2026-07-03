@@ -30,3 +30,5 @@ returns
     strip tivraStrip
 
 sec main
+  trk 2 midi |qbi
+    c 4:0 4:0 |alxd
