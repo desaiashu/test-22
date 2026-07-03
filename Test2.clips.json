@@ -25,6 +25,14 @@
             "beat": 6.25,
             "durationBeats": 0.25,
             "channel": 0
+          },
+          {
+            "id": "x29c3p",
+            "note": 48,
+            "velocity": 100,
+            "beat": 9.25,
+            "durationBeats": 0.25,
+            "channel": 0
           }
         ]
       },

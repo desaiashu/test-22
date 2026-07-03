@@ -32,6 +32,6 @@ returns
 sec main
   trk 2 midi |qbi
     c 4:0 4:0 |alxd
-      p _h x _w x _ww _qd
+      p _h x _w x _h _xxd x _w _h _xx
         v 100
-        n C#3 E3
+        n C#3 E3 C3
