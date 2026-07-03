@@ -33,6 +33,14 @@
             "beat": 9.25,
             "durationBeats": 0.25,
             "channel": 0
+          },
+          {
+            "id": "dahyll",
+            "note": 48,
+            "velocity": 100,
+            "beat": 13.75,
+            "durationBeats": 0.25,
+            "channel": 0
           }
         ]
       },
