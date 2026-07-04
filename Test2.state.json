@@ -158,7 +158,7 @@
       "vibeMode": false,
       "experienceLevel": 3,
       "defaultChannelStrip": null,
-      "pluginMode": "canvas"
+      "pluginMode": "slotsExpanding"
     },
     "playback": {
       "previewVolume": 0.7
