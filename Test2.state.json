@@ -117,8 +117,8 @@
   },
   "project": {
     "metadata": {
-      "id": "vmfpco",
-      "name": "Untitled",
+      "id": "yakxcw",
+      "name": "Test2",
       "formatVersion": "2.0.0",
       "createdAt": "",
       "modifiedAt": ""
@@ -158,7 +158,7 @@
       "vibeMode": false,
       "experienceLevel": 3,
       "defaultChannelStrip": null,
-      "pluginMode": "slotsExpanding"
+      "pluginMode": "canvas"
     },
     "playback": {
       "previewVolume": 0.7
