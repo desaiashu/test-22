@@ -29,6 +29,18 @@
   "sends": [
     {
       "trackId": "lgi",
+      "returnId": "rlt",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "qbi",
+      "returnId": "rlt",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "qbi",
       "returnId": "rbk",
       "gain": 0.0,
       "preFader": false
@@ -46,32 +58,20 @@
       "preFader": false
     },
     {
-      "trackId": "qbi",
-      "returnId": "rlt",
-      "gain": 0.0,
-      "preFader": false
-    },
-    {
-      "trackId": "qbi",
+      "trackId": "lgi",
       "returnId": "rbk",
-      "gain": 0.0,
-      "preFader": false
-    },
-    {
-      "trackId": "lgi",
-      "returnId": "rlt",
-      "gain": 0.0,
-      "preFader": false
-    },
-    {
-      "trackId": "lgi",
-      "returnId": "rqw",
       "gain": 0.0,
       "preFader": false
     },
     {
       "trackId": "qbi",
       "returnId": "ryl",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "lgi",
+      "returnId": "rqw",
       "gain": 0.0,
       "preFader": false
     }
@@ -111,7 +111,7 @@
     }
   },
   "master": {
-    "id": "mcn",
+    "id": "mgv",
     "gain": 1.0,
     "muted": false,
     "mono": false
