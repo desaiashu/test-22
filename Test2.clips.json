@@ -74,6 +74,14 @@
             "beat": 1.5,
             "durationBeats": 0.25,
             "channel": 0
+          },
+          {
+            "id": "xl3cks",
+            "note": 48,
+            "velocity": 100,
+            "beat": 5.0,
+            "durationBeats": 0.25,
+            "channel": 0
           }
         ]
       },
