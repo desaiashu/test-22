@@ -66,7 +66,16 @@
       "offsetBeats": 0.0,
       "source": {
         "type": "Midi",
-        "notes": []
+        "notes": [
+          {
+            "id": "xw83bj",
+            "note": 50,
+            "velocity": 100,
+            "beat": 1.5,
+            "durationBeats": 0.25,
+            "channel": 0
+          }
+        ]
       },
       "araEnabled": false,
       "araBypassed": false,
