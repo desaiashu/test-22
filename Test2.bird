@@ -46,6 +46,6 @@ sec main
         v 100
         n D3 C3 C#3 D3 B2
     c 24:0 4:0 |wqmp
-      p _hd _xx x _w _xx x _h _x x _qd _x x _hd
+      p _hd _xx x _h _x x _h x _h _x x _qd _x x _hd
         v 100
-        n D3 E3 G#3 C3
+        n D3 G#3 E3 G#3 C3
