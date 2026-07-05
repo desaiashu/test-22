@@ -31,10 +31,10 @@ returns
 
 sec main
   trk 1 audio |lgi
-    c 18:0 0:0 |holg
+    c 18:0 3:283 |holg
       samples/recording_1783295853_0.wav
       lane 0
-        c 18:0 0:0 |hgxx
+        c 18:0 3:283 |hgxx
           samples/recording_1783295853_0.wav
   trk 2 midi |qbi
     c 4:0 4:0 |alxd
