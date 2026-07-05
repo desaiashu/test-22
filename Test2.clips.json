@@ -209,6 +209,14 @@
             "beat": 8.25,
             "durationBeats": 0.25,
             "channel": 0
+          },
+          {
+            "id": "763wns",
+            "note": 56,
+            "velocity": 100,
+            "beat": 10.75,
+            "durationBeats": 0.25,
+            "channel": 0
           }
         ]
       },
