@@ -90,6 +90,14 @@
             "beat": 8.25,
             "durationBeats": 0.25,
             "channel": 0
+          },
+          {
+            "id": "jhaswu",
+            "note": 50,
+            "velocity": 100,
+            "beat": 12.25,
+            "durationBeats": 0.25,
+            "channel": 0
           }
         ]
       },
