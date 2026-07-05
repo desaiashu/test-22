@@ -1,7 +1,7 @@
 {
   "armState": {
     "lgi": {
-      "armed": false,
+      "armed": true,
       "audioSource": {
         "type": "hardware",
         "deviceName": "Songbird",
