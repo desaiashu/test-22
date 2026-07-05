@@ -1,3 +1,17 @@
 {
-  "armState": {}
+  "armState": {
+    "lgi": {
+      "armed": false,
+      "audioSource": {
+        "type": "hardware",
+        "deviceName": "Songbird",
+        "channels": [
+          2,
+          3
+        ]
+      },
+      "midiInput": null,
+      "inputMonitoring": "auto"
+    }
+  }
 }
