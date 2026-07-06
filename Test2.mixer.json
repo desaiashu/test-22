@@ -28,7 +28,7 @@
   "clipMix": {},
   "sends": [
     {
-      "trackId": "qbi",
+      "trackId": "lgi",
       "returnId": "ryl",
       "gain": 0.0,
       "preFader": false
@@ -40,8 +40,20 @@
       "preFader": false
     },
     {
-      "trackId": "lgi",
+      "trackId": "qbi",
       "returnId": "rbk",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "qbi",
+      "returnId": "rqw",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "lgi",
+      "returnId": "rqw",
       "gain": 0.0,
       "preFader": false
     },
@@ -52,25 +64,13 @@
       "preFader": false
     },
     {
-      "trackId": "qbi",
-      "returnId": "rqw",
-      "gain": 0.0,
-      "preFader": false
-    },
-    {
-      "trackId": "qbi",
+      "trackId": "lgi",
       "returnId": "rbk",
       "gain": 0.0,
       "preFader": false
     },
     {
-      "trackId": "lgi",
-      "returnId": "rqw",
-      "gain": 0.0,
-      "preFader": false
-    },
-    {
-      "trackId": "lgi",
+      "trackId": "qbi",
       "returnId": "ryl",
       "gain": 0.0,
       "preFader": false
@@ -111,7 +111,7 @@
     }
   },
   "master": {
-    "id": "mwx",
+    "id": "mou",
     "gain": 1.0,
     "muted": false,
     "mono": false
