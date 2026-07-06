@@ -347,6 +347,14 @@
             "beat": 13.5,
             "durationBeats": 0.5,
             "channel": 0
+          },
+          {
+            "id": "no88p7",
+            "note": 50,
+            "velocity": 100,
+            "beat": 6.0,
+            "durationBeats": 0.5,
+            "channel": 0
           }
         ]
       },
