@@ -60,3 +60,4 @@ sec main
       p _w _h xx _w xx _w _q
         v 100
         n D3 D#3
+    c 8:0 4:0 |cszv
