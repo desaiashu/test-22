@@ -282,6 +282,14 @@
             "beat": 7.75,
             "durationBeats": 0.25,
             "channel": 0
+          },
+          {
+            "id": "6nbptx",
+            "note": 50,
+            "velocity": 100,
+            "beat": 10.5,
+            "durationBeats": 0.25,
+            "channel": 0
           }
         ]
       },
