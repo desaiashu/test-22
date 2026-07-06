@@ -379,6 +379,14 @@
             "beat": 4.5,
             "durationBeats": 0.5,
             "channel": 0
+          },
+          {
+            "id": "591v4o",
+            "note": 43,
+            "velocity": 100,
+            "beat": 6.0,
+            "durationBeats": 0.5,
+            "channel": 0
           }
         ]
       },
