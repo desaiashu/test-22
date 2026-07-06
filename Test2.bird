@@ -61,6 +61,6 @@ sec main
         v 100
         n D3 D#3
     c 8:0 4:0 |cszv
-      p _w xx _ww _hd _xx
+      p _w xx _w _q xx _w _h
         v 100
-        n F3
+        n F3 G#2
