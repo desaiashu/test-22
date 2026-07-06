@@ -411,6 +411,14 @@
             "beat": 10.5,
             "durationBeats": 0.5,
             "channel": 0
+          },
+          {
+            "id": "nb8jsl",
+            "note": 43,
+            "velocity": 100,
+            "beat": 12.0,
+            "durationBeats": 0.5,
+            "channel": 0
           }
         ]
       },
