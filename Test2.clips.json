@@ -323,6 +323,14 @@
             "beat": 3.0,
             "durationBeats": 0.5,
             "channel": 0
+          },
+          {
+            "id": "7di6ew",
+            "note": 47,
+            "velocity": 100,
+            "beat": 8.5,
+            "durationBeats": 0.5,
+            "channel": 0
           }
         ]
       },
