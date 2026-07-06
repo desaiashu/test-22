@@ -54,6 +54,6 @@ sec main
         v 100
         n D3 C3 D3
     c 0:0 4:0 |eowe
-      p _hd xx _w _q xx _w _hd
+      p _hd xx _w _q xx _qd xx _w _q
         v 100
-        n D3 B2
+        n D3 B2 D#3
