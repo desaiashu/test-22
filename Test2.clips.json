@@ -517,6 +517,14 @@
             "beat": 11.5,
             "durationBeats": 0.5,
             "channel": 0
+          },
+          {
+            "id": "sp8q8h",
+            "note": 48,
+            "velocity": 100,
+            "beat": 14.0,
+            "durationBeats": 0.5,
+            "channel": 0
           }
         ]
       },
