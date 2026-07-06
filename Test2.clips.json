@@ -274,6 +274,14 @@
             "beat": 4.5,
             "durationBeats": 0.25,
             "channel": 0
+          },
+          {
+            "id": "09sfrq",
+            "note": 48,
+            "velocity": 100,
+            "beat": 7.75,
+            "durationBeats": 0.25,
+            "channel": 0
           }
         ]
       },
