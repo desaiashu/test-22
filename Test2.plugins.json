@@ -49,7 +49,8 @@
         "driveHardness": 50.0,
         "drivePresence": 0.0,
         "phaseInvert": 0.0
-      }
+      },
+      "sidechainSensitivity": 0.6
     },
     "surl": {
       "id": "surl",
@@ -87,7 +88,8 @@
         "ampSustain": 80.0,
         "ampRelease": 200.0,
         "masterLevel": 0.0
-      }
+      },
+      "sidechainSensitivity": 0.6
     },
     "rnvg": {
       "id": "rnvg",
@@ -138,7 +140,8 @@
         "driveHardness": 50.0,
         "drivePresence": 0.0,
         "phaseInvert": 0.0
-      }
+      },
+      "sidechainSensitivity": 0.6
     },
     "iwyg": {
       "id": "iwyg",
@@ -154,7 +157,8 @@
         "levelDb": 6.0,
         "dryWet": 100.0
       },
-      "presetName": "Hall"
+      "presetName": "Hall",
+      "sidechainSensitivity": 0.6
     },
     "fwgf": {
       "id": "fwgf",
@@ -205,7 +209,8 @@
         "driveHardness": 50.0,
         "drivePresence": 0.0,
         "phaseInvert": 0.0
-      }
+      },
+      "sidechainSensitivity": 0.6
     },
     "fldz": {
       "id": "fldz",
@@ -219,7 +224,8 @@
         "predelayMs": 5.0,
         "dryWet": 100.0
       },
-      "presetName": "Plate"
+      "presetName": "Plate",
+      "sidechainSensitivity": 0.6
     },
     "vblq": {
       "id": "vblq",
@@ -270,7 +276,8 @@
         "driveHardness": 50.0,
         "drivePresence": 0.0,
         "phaseInvert": 0.0
-      }
+      },
+      "sidechainSensitivity": 0.6
     },
     "uimu": {
       "id": "uimu",
@@ -294,7 +301,8 @@
         "width": 100.0,
         "timeMode": 0.0,
         "dryWet": 100.0
-      }
+      },
+      "sidechainSensitivity": 0.6
     },
     "otxv": {
       "id": "otxv",
@@ -345,7 +353,8 @@
         "driveHardness": 50.0,
         "drivePresence": 0.0,
         "phaseInvert": 0.0
-      }
+      },
+      "sidechainSensitivity": 0.6
     },
     "nsij": {
       "id": "nsij",
@@ -363,7 +372,8 @@
         "presence": 0.0,
         "outputGainDb": 0.0,
         "dryWet": 100.0
-      }
+      },
+      "sidechainSensitivity": 0.6
     },
     "msbg": {
       "id": "msbg",
@@ -414,7 +424,8 @@
         "driveHardness": 50.0,
         "drivePresence": 0.0,
         "phaseInvert": 0.0
-      }
+      },
+      "sidechainSensitivity": 0.6
     }
   }
 }

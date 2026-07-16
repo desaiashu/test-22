@@ -2,7 +2,7 @@
   "chat": {
     "threads": [],
     "activeThreadId": "",
-    "chatMode": "copilot",
+    "chatMode": "assistant",
     "selectedModel": "balanced"
   },
   "generation": {

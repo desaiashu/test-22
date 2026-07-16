@@ -131,7 +131,7 @@
   },
   "project": {
     "metadata": {
-      "id": "kfvzdn",
+      "id": "oibgvz",
       "name": "Test2",
       "formatVersion": "2.0.0",
       "createdAt": "",
@@ -144,7 +144,6 @@
       "bufferSize": 512
     },
     "trackAppearance": {},
-    "notes": {},
     "customEditors": {},
     "scriptFxEditors": {},
     "videoFilePath": null
@@ -158,7 +157,7 @@
       "linkEnabled": false,
       "linkStartStopSync": true,
       "linkCustomOffsetMs": 0.0,
-      "directMonitoring": true
+      "directMonitoring": false
     },
     "appearance": {
       "theme": "system"
@@ -179,7 +178,8 @@
     },
     "audioDevices": {
       "audioOutputDevice": "Default",
-      "audioInputDevice": "None"
+      "audioInputDevice": "None",
+      "masterOutputPair": 0
     },
     "hasApiKey": false
   }
