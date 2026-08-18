@@ -1,0 +1,31 @@
+{
+  "notes": [
+    {
+      "id": "note_1785361807525_1",
+      "view": "arrangement",
+      "text": "",
+      "archived": false,
+      "createdAt": 1785361807525,
+      "x": 27.89478470247817,
+      "y": 1.0
+    },
+    {
+      "id": "note_1785361808837_2",
+      "view": "arrangement",
+      "text": "",
+      "archived": false,
+      "createdAt": 1785361808837,
+      "x": 42.890221290127855,
+      "y": 1.0
+    },
+    {
+      "id": "note_1785361810679_3",
+      "view": "arrangement",
+      "text": "",
+      "archived": false,
+      "createdAt": 1785361810679,
+      "x": 16.613604040910968,
+      "y": 0.0
+    }
+  ]
+}

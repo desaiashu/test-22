@@ -1,0 +1,141 @@
+{
+  "master": {
+    "id": "moq",
+    "gain": 1.0,
+    "muted": false,
+    "mono": false
+  },
+  "clipMix": {},
+  "sends": [
+    {
+      "trackId": "lgh",
+      "returnId": "rwc",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "hcv",
+      "returnId": "rwc",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "hcv",
+      "returnId": "rxc",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "ixz",
+      "returnId": "rxc",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "lgh",
+      "returnId": "rav",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "wjb",
+      "returnId": "rav",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "wjb",
+      "returnId": "rxc",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "hcv",
+      "returnId": "rlz",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "ixz",
+      "returnId": "rlz",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "ixz",
+      "returnId": "rav",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "wjb",
+      "returnId": "rwc",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "ixz",
+      "returnId": "rwc",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "hcv",
+      "returnId": "rav",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "wjb",
+      "returnId": "rlz",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "lgh",
+      "returnId": "rlz",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "lgh",
+      "returnId": "rxc",
+      "gain": 0.0,
+      "preFader": false
+    }
+  ],
+  "returns": {
+    "rxc": {
+      "id": "rxc",
+      "name": "Hall",
+      "busIndex": 0,
+      "gain": 1.0,
+      "pan": 0.0,
+      "muted": false
+    },
+    "rlz": {
+      "id": "rlz",
+      "name": "Plate",
+      "busIndex": 1,
+      "gain": 1.0,
+      "pan": 0.0,
+      "muted": false
+    },
+    "rwc": {
+      "id": "rwc",
+      "name": "Delay",
+      "busIndex": 2,
+      "gain": 1.0,
+      "pan": 0.0,
+      "muted": false
+    },
+    "rav": {
+      "id": "rav",
+      "name": "Color",
+      "busIndex": 3,
+      "gain": 1.0,
+      "pan": 0.0,
+      "muted": false
+    }
+  }
+}

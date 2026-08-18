@@ -1,0 +1,334 @@
+{
+  "gawx": {
+    "id": "gawx",
+    "trackId": "ixz",
+    "name": "Chicago sketch 10-Mini V3.wav",
+    "startBeat": 66.45833333333333,
+    "lengthBeats": 138.66666666666666,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Chicago sketch 10-Mini V3.wav",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 0,
+      "timeStretchMode": "Signalsmith",
+      "sourceBpmOrigin": "Inherited"
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": false,
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "whpb": {
+    "id": "whpb",
+    "trackId": "hcv",
+    "name": "midi - clip",
+    "startBeat": 48.0,
+    "lengthBeats": 16.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Midi",
+      "notes": [
+        {
+          "id": "vdlaok",
+          "note": 49,
+          "velocity": 100,
+          "beat": 3.0,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "vdlbxt",
+          "note": 45,
+          "velocity": 100,
+          "beat": 5.25,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "vdlbxs",
+          "note": 45,
+          "velocity": 100,
+          "beat": 6.5,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "vdmnvn",
+          "note": 49,
+          "velocity": 100,
+          "beat": 7.75,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "vdmnvm",
+          "note": 54,
+          "velocity": 100,
+          "beat": 9.5,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "vdmpfl",
+          "note": 45,
+          "velocity": 100,
+          "beat": 10.5,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "vdmmcm",
+          "note": 49,
+          "velocity": 100,
+          "beat": 5.25,
+          "durationBeats": 0.25,
+          "channel": 0
+        }
+      ]
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": false,
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zwlw": {
+    "id": "zwlw",
+    "trackId": "wjb",
+    "name": "lyria3-c-minor-pad-130-bpm-1785451236195-vl9y3nux.mp3",
+    "startBeat": 47.666666666666664,
+    "lengthBeats": 46.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/generated/lyria3-c-minor-pad-130-bpm-1785451236195-vl9y3nux.mp3",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 0,
+      "timeStretchMode": "Signalsmith",
+      "sourceBpmOrigin": "Inherited"
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": false,
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "cste": {
+    "id": "cste",
+    "trackId": "lgh",
+    "name": "MIDI - clip",
+    "startBeat": 76.0,
+    "lengthBeats": 40.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Midi",
+      "notes": [
+        {
+          "id": "vdofyd",
+          "note": 47,
+          "velocity": 85,
+          "beat": 0.0,
+          "durationBeats": 4.0,
+          "channel": 0
+        },
+        {
+          "id": "vdohic",
+          "note": 54,
+          "velocity": 85,
+          "beat": 0.0,
+          "durationBeats": 4.0,
+          "channel": 0
+        },
+        {
+          "id": "vdohib",
+          "note": 57,
+          "velocity": 85,
+          "beat": 0.0,
+          "durationBeats": 4.0,
+          "channel": 0
+        },
+        {
+          "id": "vdohia",
+          "note": 61,
+          "velocity": 85,
+          "beat": 0.0,
+          "durationBeats": 4.0,
+          "channel": 0
+        },
+        {
+          "id": "vdohhr",
+          "note": 64,
+          "velocity": 85,
+          "beat": 0.0,
+          "durationBeats": 4.0,
+          "channel": 0
+        },
+        {
+          "id": "vdoixe",
+          "note": 40,
+          "velocity": 80,
+          "beat": 8.0,
+          "durationBeats": 4.0,
+          "channel": 0
+        },
+        {
+          "id": "vdoixd",
+          "note": 52,
+          "velocity": 80,
+          "beat": 8.0,
+          "durationBeats": 4.0,
+          "channel": 0
+        },
+        {
+          "id": "vdoixc",
+          "note": 56,
+          "velocity": 80,
+          "beat": 8.0,
+          "durationBeats": 4.0,
+          "channel": 0
+        },
+        {
+          "id": "vdoixj",
+          "note": 58,
+          "velocity": 80,
+          "beat": 8.0,
+          "durationBeats": 4.0,
+          "channel": 0
+        },
+        {
+          "id": "vdocpq",
+          "note": 62,
+          "velocity": 80,
+          "beat": 8.0,
+          "durationBeats": 4.0,
+          "channel": 0
+        },
+        {
+          "id": "vdnsav",
+          "note": 45,
+          "velocity": 90,
+          "beat": 16.0,
+          "durationBeats": 4.0,
+          "channel": 0
+        },
+        {
+          "id": "vdnsau",
+          "note": 52,
+          "velocity": 90,
+          "beat": 16.0,
+          "durationBeats": 4.0,
+          "channel": 0
+        },
+        {
+          "id": "vdnrzf",
+          "note": 56,
+          "velocity": 90,
+          "beat": 16.0,
+          "durationBeats": 4.0,
+          "channel": 0
+        },
+        {
+          "id": "vdnrze",
+          "note": 61,
+          "velocity": 90,
+          "beat": 16.0,
+          "durationBeats": 4.0,
+          "channel": 0
+        },
+        {
+          "id": "vdnrzd",
+          "note": 64,
+          "velocity": 90,
+          "beat": 16.0,
+          "durationBeats": 4.0,
+          "channel": 0
+        },
+        {
+          "id": "vdnrzc",
+          "note": 68,
+          "velocity": 90,
+          "beat": 16.0,
+          "durationBeats": 4.0,
+          "channel": 0
+        },
+        {
+          "id": "vdntnb",
+          "note": 42,
+          "velocity": 82,
+          "beat": 32.0,
+          "durationBeats": 4.0,
+          "channel": 0
+        },
+        {
+          "id": "vdnwmw",
+          "note": 52,
+          "velocity": 82,
+          "beat": 32.0,
+          "durationBeats": 4.0,
+          "channel": 0
+        },
+        {
+          "id": "vdnwmv",
+          "note": 57,
+          "velocity": 82,
+          "beat": 32.0,
+          "durationBeats": 4.0,
+          "channel": 0
+        },
+        {
+          "id": "vdnwmu",
+          "note": 61,
+          "velocity": 82,
+          "beat": 32.0,
+          "durationBeats": 4.0,
+          "channel": 0
+        },
+        {
+          "id": "vdnwml",
+          "note": 64,
+          "velocity": 82,
+          "beat": 32.0,
+          "durationBeats": 4.0,
+          "channel": 0
+        }
+      ]
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": false,
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  }
+}

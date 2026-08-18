@@ -1,0 +1,73 @@
+sig
+  bpm 130
+  system 12tet western
+  scale C chromatic
+
+arr
+  main 32 |ook
+
+tracks
+  1 audio |ixz
+    type audio
+    strip tivraStrip
+  2 midi |hcv
+    type midi
+    plugin tivra4OSC
+    fx tivraModularFx
+    strip tivraStrip
+  3 Audio |wjb
+    type audio
+    strip tivraStrip
+  4 MIDI |lgh
+    type midi
+    strip tivraStrip
+
+returns
+  0 Hall |rxc
+    fx tivraHall
+    strip tivraStrip
+  1 Plate |rlz
+    fx tivraPlate
+    strip tivraStrip
+  2 Delay |rwc
+    fx tivraDelay
+    strip tivraStrip
+  3 Color |rav
+    fx tivraDistortion
+    strip tivraStrip
+
+sec main
+  trk 1 audio |ixz
+    c 16:236 34:256 |gawx
+      'samples/Chicago sketch 10-Mini V3.wav'
+  trk 2 midi |hcv
+    c 12:0 4:0 |whpb
+      p _hd x _h x _q x _q x _qd x _xxd x _w _q _x
+        v 100
+        n C#3 A2 A2 C#3 F#3 A2
+      p _w _q _x x _ww _h _xx
+        v 100
+        n C#3
+  trk 3 Audio |wjb
+    c 11:352 11:192 |zwlw
+      samples/generated/lyria3-c-minor-pad-130-bpm-1785451236195-vl9y3nux.mp3
+  trk 4 MIDI |lgh
+    c 19:0 10:0 |cste
+      p w _w w _w w _w3 w _w
+        v 85 . 90 82
+        n B2 E2 A2 F#2
+        .
+        v 85 . 90 82
+        n F#3 E3 E3 E3
+        .
+        v 85 . 90 82
+        n A3 G#3 G#3 A3
+        .
+        v 85 . 90 82
+        n C#4 A#3 C#4 C#4
+        .
+        v 85 . 90 82
+        n E4 D4 E4 E4
+      p _w4 w _w5
+        v 90
+        n G#4
