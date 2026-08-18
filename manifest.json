@@ -1,4 +1,12 @@
 {
+  "samples/Chicago sketch 10-Mini V3.wav": {
+    "sha256": "45e12127a81c3cf064f5b7f5612b4470ba468e3e2121f1c0b9ba339178394b40",
+    "bytes": 12288080
+  },
+  "samples/generated/lyria3-c-minor-pad-130-bpm-1785451236195-vl9y3nux.mp3": {
+    "sha256": "5cc9e9ebb35a3e4c3839f5a0603cb4d84d6a5669e8d9e753bc912476c096bb1d",
+    "bytes": 744609
+  },
   "samples/recording_1783295853_0.wav": {
     "sha256": "bcae6a17241ad48111e85cdb22c833575fb8d6ff00cb8ae9aa8e7c42562453fa",
     "bytes": 2650180
