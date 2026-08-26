@@ -8,62 +8,8 @@
   "clipMix": {},
   "sends": [
     {
-      "trackId": "lgh",
-      "returnId": "rav",
-      "gain": 0.0,
-      "preFader": false
-    },
-    {
-      "trackId": "hcv",
-      "returnId": "rlz",
-      "gain": 0.0,
-      "preFader": false
-    },
-    {
-      "trackId": "wjb",
-      "returnId": "rwc",
-      "gain": 0.0,
-      "preFader": false
-    },
-    {
-      "trackId": "ixz",
-      "returnId": "rxc",
-      "gain": 0.0,
-      "preFader": false
-    },
-    {
-      "trackId": "lgh",
-      "returnId": "rwc",
-      "gain": 0.0,
-      "preFader": false
-    },
-    {
       "trackId": "hcv",
       "returnId": "rwc",
-      "gain": 0.0,
-      "preFader": false
-    },
-    {
-      "trackId": "hcv",
-      "returnId": "rav",
-      "gain": 0.0,
-      "preFader": false
-    },
-    {
-      "trackId": "wjb",
-      "returnId": "rlz",
-      "gain": 0.0,
-      "preFader": false
-    },
-    {
-      "trackId": "wjb",
-      "returnId": "rav",
-      "gain": 0.0,
-      "preFader": false
-    },
-    {
-      "trackId": "lgh",
-      "returnId": "rlz",
       "gain": 0.0,
       "preFader": false
     },
@@ -75,12 +21,66 @@
     },
     {
       "trackId": "ixz",
-      "returnId": "rwc",
+      "returnId": "rav",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "lgh",
+      "returnId": "rav",
       "gain": 0.0,
       "preFader": false
     },
     {
       "trackId": "ixz",
+      "returnId": "rwc",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "wjb",
+      "returnId": "rav",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "ixz",
+      "returnId": "rxc",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "ixz",
+      "returnId": "rlz",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "wjb",
+      "returnId": "rwc",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "hcv",
+      "returnId": "rav",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "wjb",
+      "returnId": "rlz",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "wjb",
+      "returnId": "rxc",
+      "gain": 0.0,
+      "preFader": false
+    },
+    {
+      "trackId": "lgh",
       "returnId": "rlz",
       "gain": 0.0,
       "preFader": false
@@ -92,14 +92,14 @@
       "preFader": false
     },
     {
-      "trackId": "ixz",
-      "returnId": "rav",
+      "trackId": "hcv",
+      "returnId": "rlz",
       "gain": 0.0,
       "preFader": false
     },
     {
-      "trackId": "wjb",
-      "returnId": "rxc",
+      "trackId": "lgh",
+      "returnId": "rwc",
       "gain": 0.0,
       "preFader": false
     }
